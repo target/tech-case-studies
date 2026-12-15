@@ -20,7 +20,7 @@ The application chooses a single default behavior per process using the `DEFAULT
   - `SLOW_RESPONSE`
   - `RANDOM_FAILURES`
 
-If `DEFAULT_BEHAVIOR` is set to anything else, the service will fail when it tries to resolve the behavior (it throws a "default behaviour not configured" exception).
+If `DEFAULT_BEHAVIOR` is set to anything else, the service will fail when it tries to resolve the behavior (it throws a "default behavior not configured" exception).
 
 Assumptions in the examples:
 
