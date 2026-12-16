@@ -53,7 +53,7 @@ public class Behaviors {
 
     public InducedBehavior getConfiguredBehavior() {
        return getBehavior(configuredDefaultBehavior)
-               .orElseThrow(() ->   new RuntimeException("default behaviour not configured"));
+               .orElseThrow(() ->   new RuntimeException("default behavior not configured"));
     }
 
     public Optional<InducedBehavior> getBehavior(BehaviorType type) {
